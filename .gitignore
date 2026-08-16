@@ -1,7 +1,10 @@
-__pycache__/
-*.pyc
-runs/
+videos/
+yolo11n.pt
+yolo11n/
 output/
 dataset/
+runs/
+__pycache__/
+*.pyc
 .venv/
 venv/
